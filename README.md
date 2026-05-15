@@ -8,4 +8,6 @@ Optional spell correction flags likely typos in yellow as you type and applies f
 
 Ships as a standalone Windows EXE with no dependencies or installation required.
 
-<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/4cda8ed8-f61e-4777-ac24-02fdd24653c2" />
+---
+Photo example of it saving 31% token usage! This thing is awesome!
+<img width="2559" height="1394" alt="Screenshot 2026-05-15 025511" src="https://github.com/user-attachments/assets/439f48fe-d50a-4692-bc63-30ec157ff844" />
