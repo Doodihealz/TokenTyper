@@ -8,3 +8,4 @@ Optional spell correction flags likely typos in yellow as you type and applies f
 
 Ships as a standalone Windows EXE with no dependencies or installation required.
 
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/4cda8ed8-f61e-4777-ac24-02fdd24653c2" />
